@@ -1,0 +1,7 @@
+# Git LFS track binary robotics image assets
+public/assets/robot/robot.png filter=lfs diff=lfs merge=lfs -text
+public/assets/robot/exploded-frames/*.jpg filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.webp filter=lfs diff=lfs merge=lfs -text
