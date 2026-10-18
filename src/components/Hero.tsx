@@ -44,7 +44,7 @@ const HERO_HOTSPOTS: Hotspot[] = [
     telemetry: '820 THz // 99.98% SYNC',
     detail: 'Concentric ring optical transceiver monitoring motor flux and cranial neural compute state.',
     x: 72.5,
-    y: 21.5,
+    y: 19.5,
     badgeAlign: 'left',
     color: 'amber',
   },
@@ -55,7 +55,7 @@ const HERO_HOTSPOTS: Hotspot[] = [
     telemetry: '144 dB HDR // 120 FPS',
     detail: 'Binocular multi-spectral depth & RGB-IR sensor with real-time stereoscopic parallax.',
     x: 60.5,
-    y: 29.5,
+    y: 27.5,
     badgeAlign: 'left',
     color: 'cyan',
   },
@@ -66,7 +66,7 @@ const HERO_HOTSPOTS: Hotspot[] = [
     telemetry: '0.01N // 10 kHz SAMPLING',
     detail: '16 DoF harmonic phalange servos with sub-milliradian tactile sensitivity feedback.',
     x: 57.5,
-    y: 56.5,
+    y: 57.0,
     badgeAlign: 'left',
     color: 'cyan',
   },
@@ -77,7 +77,7 @@ const HERO_HOTSPOTS: Hotspot[] = [
     telemetry: '7,060 MPa // AS9100D',
     detail: 'Autoclave-cured 2x2 twill carbon weave shoulder spar with embedded bus architecture.',
     x: 79.5,
-    y: 77.5,
+    y: 80.0,
     badgeAlign: 'left',
     color: 'amber',
   },
@@ -128,12 +128,12 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 xl:gap-12 items-center">
           
-          {/* Left Column: Narrative & Engineering Credibility (7 Columns for Generous Typographic Clearance) */}
+          {/* Left Column: Narrative & Engineering Credibility (6 Columns) */}
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-7 flex flex-col justify-center lg:pr-6"
+            className="lg:col-span-6 flex flex-col justify-center lg:pr-4"
           >
             
             {/* Architectural Classification Datum */}
@@ -212,9 +212,9 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
 
           </motion.div>
 
-          {/* Right Column: Hero Visual & Robot Silhouette Presentation (5 Columns, Right-Anchored) */}
+          {/* Right Column: Hero Visual & Robot Silhouette Presentation (6 Columns, Right-Anchored, Widescreen) */}
           <div 
-            className="lg:col-span-5 relative flex items-center justify-center lg:justify-end"
+            className="lg:col-span-6 relative flex items-center justify-center lg:justify-end"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
           >
@@ -223,14 +223,14 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
             <div className="absolute w-80 h-80 sm:w-[440px] sm:h-[440px] rounded-full border border-white/5 pointer-events-none" />
             <div className="absolute w-48 h-48 rounded-full bg-aether-amber/20 blur-3xl pointer-events-none animate-pulse-subtle" />
 
-            {/* 3D Motion Container with Spring Perspective */}
+            {/* 3D Motion Container with Spring Perspective (Wider Width & Sleeker Horizontal Footprint) */}
             <motion.div 
               style={{
                 rotateX,
                 rotateY,
                 transformStyle: 'preserve-3d',
               }}
-              className="relative w-full max-w-lg lg:max-w-md xl:max-w-lg mx-auto lg:ml-auto lg:mr-0"
+              className="relative w-full max-w-2xl lg:max-w-[560px] xl:max-w-[620px] 2xl:max-w-[660px] mx-auto lg:ml-auto lg:mr-0"
             >
               {/* Technical Framing Box - Solid Obsidian with Hairline CNC Border */}
               <div className="relative p-2 rounded-sm bg-[#060609] border border-neutral-800 shadow-[0_25px_60px_rgba(0,0,0,0.95)]">
@@ -239,37 +239,37 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
                 <div className="hud-corner-bl" />
                 <div className="hud-corner-br" />
 
-                {/* Top Control Header: Multi-Spectrum Filter Selector & Landmark Toggle */}
-                <div className="flex flex-wrap items-center justify-between px-3 py-2 border-b border-white/[0.08] font-mono text-[10px] text-neutral-400 gap-2 bg-black/50">
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 bg-aether-amber" />
-                    <span className="text-white font-semibold">DIAGNOSTIC VIEWPORT</span>
+                {/* Top Control Header: Multi-Spectrum Filter Selector & Landmark Toggle (Strictly Single Line) */}
+                <div className="flex items-center justify-between px-3.5 py-1.5 border-b border-white/[0.08] font-mono text-[10px] text-neutral-400 gap-2 bg-black/60 whitespace-nowrap overflow-hidden">
+                  <div className="flex items-center gap-2 shrink-0">
+                    <span className="w-1.5 h-1.5 bg-aether-amber shrink-0" />
+                    <span className="text-white font-semibold tracking-wider text-[10px] whitespace-nowrap">DIAGNOSTIC VIEWPORT</span>
                   </div>
 
                   {/* Mode & Landmark Toggles */}
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-1.5 shrink-0">
                     <button
                       onClick={() => {
                         playMechanicalClick(2100, 0.03);
                         setShowAllLandmarks(!showAllLandmarks);
                       }}
-                      className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider border transition-colors cursor-pointer flex items-center gap-1 active:translate-y-0.5 ${
+                      className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider border transition-colors cursor-pointer flex items-center gap-1 active:translate-y-0.5 whitespace-nowrap ${
                         showAllLandmarks
                           ? 'bg-aether-amber/20 border-aether-amber/60 text-aether-amber'
                           : 'bg-black/40 border-white/10 text-neutral-400 hover:text-white'
                       }`}
                     >
-                      <Crosshair className="w-2.5 h-2.5" />
-                      <span>{showAllLandmarks ? 'HUD RETICLES ON' : 'HUD RETICLES OFF'}</span>
+                      <Crosshair className="w-2.5 h-2.5 shrink-0" />
+                      <span className="whitespace-nowrap">{showAllLandmarks ? 'HUD RETICLES ON' : 'HUD RETICLES OFF'}</span>
                     </button>
 
-                    <div className="flex items-center gap-1 bg-black/60 p-0.5 rounded border border-white/10">
+                    <div className="flex items-center gap-0.5 bg-black/60 p-0.5 rounded border border-white/10 shrink-0">
                       <button
                         onClick={() => {
                           playMechanicalClick(1800, 0.02);
                           setSensorMode('optical');
                         }}
-                        className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider transition-colors cursor-pointer active:translate-y-0.5 ${
+                        className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider transition-colors cursor-pointer active:translate-y-0.5 whitespace-nowrap ${
                           sensorMode === 'optical'
                             ? 'bg-aether-amber text-black font-bold'
                             : 'text-neutral-400 hover:text-white'
@@ -282,7 +282,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
                           playMechanicalClick(1600, 0.02);
                           setSensorMode('thermal');
                         }}
-                        className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider transition-colors cursor-pointer active:translate-y-0.5 ${
+                        className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider transition-colors cursor-pointer active:translate-y-0.5 whitespace-nowrap ${
                           sensorMode === 'thermal'
                             ? 'bg-amber-500 text-black font-bold'
                             : 'text-neutral-400 hover:text-white'
@@ -295,7 +295,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
                           playMechanicalClick(2400, 0.02);
                           setSensorMode('lattice');
                         }}
-                        className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider transition-colors cursor-pointer active:translate-y-0.5 ${
+                        className={`px-2 py-0.5 rounded text-[9px] uppercase tracking-wider transition-colors cursor-pointer active:translate-y-0.5 whitespace-nowrap ${
                           sensorMode === 'lattice'
                             ? 'bg-aether-cyan text-black font-bold'
                             : 'text-neutral-400 hover:text-white'
@@ -307,14 +307,14 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
                   </div>
                 </div>
 
-                {/* EXACT ASPECT RATIO MATCHING robot.png (1024 / 596) */}
-                <div className="relative w-full aspect-[1024/596] overflow-hidden bg-black/95 flex items-center justify-center select-none group">
+                {/* Sleeker Widescreen Viewport Ratio (Reduced Vertical Height) */}
+                <div className="relative w-full aspect-[1024/490] overflow-hidden bg-black/95 flex items-center justify-center select-none group">
                   
-                  {/* Base Product Image: 100% fits container without cropping */}
+                  {/* Base Product Image */}
                   <img
                     src="/assets/robot/robot.png"
                     alt="AETHER-01 Autonomous Cognitive Humanoid Robot"
-                    className={`w-full h-full object-cover object-center filter transition-all duration-500 ${
+                    className={`w-full h-full object-cover object-[center_32%] filter transition-all duration-500 ${
                       sensorMode === 'thermal'
                         ? 'hue-rotate-[-30deg] contrast-150 saturate-200'
                         : sensorMode === 'lattice'
@@ -525,21 +525,21 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
 
                 </div>
 
-                {/* Sub-Viewport Diagnostic Status Bar */}
-                <div className="flex items-center justify-between px-3.5 py-2.5 border-t border-white/[0.08] font-mono text-[10px] text-neutral-400 bg-neutral-950/90">
-                  <div className="flex items-center gap-2.5">
-                    <div className="flex items-center gap-1 text-neutral-300">
-                      <Activity className="w-3 h-3 text-aether-amber animate-pulse" />
-                      <span>PENSIVE POSE</span>
+                {/* Sub-Viewport Diagnostic Status Bar (Strictly Single Line & Compact Height) */}
+                <div className="flex items-center justify-between px-3 py-1.5 sm:px-3.5 sm:py-2 border-t border-white/[0.08] font-mono text-[10px] text-neutral-400 bg-neutral-950/90 whitespace-nowrap overflow-hidden gap-2">
+                  <div className="flex items-center gap-2 shrink-0">
+                    <div className="flex items-center gap-1 text-neutral-300 shrink-0">
+                      <Activity className="w-3 h-3 text-aether-amber animate-pulse shrink-0" />
+                      <span className="whitespace-nowrap">PENSIVE POSE</span>
                     </div>
-                    <span className="text-neutral-700">|</span>
-                    <span className="text-neutral-400 hidden sm:inline">52 DoF CALIBRATED</span>
+                    <span className="text-neutral-700 shrink-0">|</span>
+                    <span className="text-neutral-400 hidden sm:inline whitespace-nowrap shrink-0">52 DoF CALIBRATED</span>
                   </div>
 
                   {/* Realtime Waveform Equalizer */}
-                  <div className="hidden sm:flex items-center gap-1.5 bg-black/60 px-2.5 py-1 rounded border border-white/10 font-mono text-[9px] text-neutral-400">
-                    <span className="text-aether-amber font-bold">SYNAPSE FLUX:</span>
-                    <div className="flex items-end gap-0.5 h-3">
+                  <div className="hidden md:flex items-center gap-1.5 bg-black/60 px-2 py-0.5 rounded border border-white/10 font-mono text-[9px] text-neutral-400 shrink-0">
+                    <span className="text-aether-amber font-bold whitespace-nowrap">SYNAPSE FLUX:</span>
+                    <div className="flex items-end gap-0.5 h-3 shrink-0">
                       <span className="w-0.5 bg-aether-amber h-2 animate-pulse" />
                       <span className="w-0.5 bg-aether-amber h-3 animate-pulse delay-75" />
                       <span className="w-0.5 bg-aether-amber h-1.5 animate-pulse delay-150" />
@@ -550,10 +550,10 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
 
                   <button
                     onClick={onExploreEngineering}
-                    className="text-white hover:text-aether-amber transition-colors flex items-center gap-1.5 cursor-pointer font-medium"
+                    className="text-white hover:text-aether-amber transition-colors flex items-center gap-1.5 cursor-pointer font-medium shrink-0 whitespace-nowrap"
                   >
-                    <Layers className="w-3.5 h-3.5 text-aether-amber" />
-                    <span>EXPLODE 3D CAD</span>
+                    <Layers className="w-3.5 h-3.5 text-aether-amber shrink-0" />
+                    <span className="whitespace-nowrap">EXPLODE 3D CAD</span>
                   </button>
                 </div>
               </div>
