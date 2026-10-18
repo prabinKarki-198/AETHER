@@ -126,14 +126,14 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
       <div className="absolute inset-0 bg-radial-vignette pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 xl:gap-12 items-center">
           
-          {/* Left Column: Narrative & Engineering Credibility */}
+          {/* Left Column: Narrative & Engineering Credibility (7 Columns for Generous Typographic Clearance) */}
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:col-span-6 flex flex-col justify-center"
+            className="lg:col-span-7 flex flex-col justify-center lg:pr-6"
           >
             
             {/* Architectural Classification Datum */}
@@ -144,8 +144,8 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
               <span className="text-neutral-600 hidden sm:inline">// REV 2.4</span>
             </div>
 
-            {/* Monumental Monolithic Headline (Solid High-Contrast Typography, No Cheesy Gradients) */}
-            <h1 className="font-display font-extrabold text-4xl sm:text-6xl lg:text-5xl xl:text-6xl 2xl:text-7xl tracking-tight text-white uppercase leading-[0.94] mb-8">
+            {/* Monumental Monolithic Headline (Sized with generous clearance to prevent any viewport overlap) */}
+            <h1 className="font-display font-extrabold text-3xl sm:text-5xl lg:text-4xl xl:text-[2.85rem] 2xl:text-[3.6rem] tracking-tight text-white uppercase leading-[0.96] mb-8">
               BEYOND<br />
               AUTOMATION.<br />
               <span className="text-aether-amber">PURE COGNITION.</span>
@@ -212,9 +212,9 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
 
           </motion.div>
 
-          {/* Right Column: Hero Visual & Robot Silhouette Presentation (ENHANCED 3D & RETICLES) */}
+          {/* Right Column: Hero Visual & Robot Silhouette Presentation (5 Columns, Right-Anchored) */}
           <div 
-            className="lg:col-span-6 relative flex items-center justify-center"
+            className="lg:col-span-5 relative flex items-center justify-center lg:justify-end"
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
           >
@@ -230,7 +230,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
                 rotateY,
                 transformStyle: 'preserve-3d',
               }}
-              className="relative w-full max-w-xl mx-auto"
+              className="relative w-full max-w-lg lg:max-w-md xl:max-w-lg mx-auto lg:ml-auto lg:mr-0"
             >
               {/* Technical Framing Box - Solid Obsidian with Hairline CNC Border */}
               <div className="relative p-2 rounded-sm bg-[#060609] border border-neutral-800 shadow-[0_25px_60px_rgba(0,0,0,0.95)]">
