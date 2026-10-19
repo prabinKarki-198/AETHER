@@ -291,14 +291,14 @@ export const ExplodedView: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
           <div>
-            <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-neutral-400 mb-3">
-              <span className="text-aether-amber font-semibold">[ SECTION // 03 ]</span>
-              <span className="text-neutral-600">──</span>
+            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.25em] text-neutral-400 uppercase mb-4">
+              <span className="text-aether-amber font-bold">03</span>
+              <span className="w-6 h-px bg-neutral-800" />
               <span>MECHATRONIC DECOMPOSITION</span>
             </div>
-            <h2 className="font-display font-bold text-3xl sm:text-5xl text-white uppercase tracking-tight">
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white uppercase tracking-tight leading-[1.08]">
               INTERACTIVE <br />
               <span className="text-aether-amber">
                 EXPLODED ARCHITECTURE
@@ -306,9 +306,9 @@ export const ExplodedView: React.FC = () => {
             </h2>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-            <div className="px-4 py-2 bg-neutral-950 border border-neutral-800 rounded-sm font-mono text-xs text-neutral-300 flex items-center gap-3">
-              <span className="w-1.5 h-1.5 bg-aether-amber" />
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+            <div className="px-3.5 py-2 bg-neutral-950 border border-neutral-800 rounded-sm font-mono text-[11px] text-neutral-300 flex items-center gap-2.5">
+              <span className="w-1.5 h-1.5 bg-aether-amber animate-pulse shrink-0" />
               <span className="tracking-wide">HOVER / SCRUB TO SEPARATE CHASSIS</span>
             </div>
 
@@ -317,7 +317,7 @@ export const ExplodedView: React.FC = () => {
                 setIsAutoPlaying(!isAutoPlaying);
                 setIsPinned(false);
               }}
-              className="px-4 py-2 bg-neutral-950 hover:bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-white font-mono text-xs uppercase tracking-wider rounded-sm transition-colors flex items-center gap-2 cursor-pointer active:translate-y-0.5"
+              className="px-4 py-2 bg-neutral-950 hover:bg-neutral-900 border border-neutral-800 hover:border-neutral-600 text-white font-mono text-xs uppercase tracking-wider rounded-sm transition-colors flex items-center justify-center gap-2 cursor-pointer active:translate-y-0.5"
             >
               {isAutoPlaying ? <Pause className="w-3.5 h-3.5 text-aether-amber" /> : <Play className="w-3.5 h-3.5 text-aether-amber" />}
               <span>{isAutoPlaying ? 'Pause Cycle' : 'Auto Deconstruct'}</span>
@@ -484,11 +484,11 @@ export const ExplodedView: React.FC = () => {
           </div>
 
           {/* Bottom Interactive Scrub Control Bar */}
-          <div className="mt-3 pt-3 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-4 px-2">
+          <div className="mt-3 pt-3 border-t border-white/[0.08] flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 px-2">
             
             {/* Scrubber Slider */}
             <div className="w-full sm:flex-1 flex items-center gap-3">
-              <span className="font-mono text-[10px] uppercase text-neutral-500">
+              <span className="font-mono text-[10px] uppercase text-neutral-500 whitespace-nowrap shrink-0">
                 0% Assembled
               </span>
               <input
@@ -500,7 +500,7 @@ export const ExplodedView: React.FC = () => {
                 onInput={handleSliderChange}
                 className="w-full h-1.5 bg-neutral-800 rounded-lg appearance-none cursor-pointer accent-aether-amber focus:outline-none"
               />
-              <span className="font-mono text-[10px] uppercase text-aether-amber font-semibold">
+              <span className="font-mono text-[10px] uppercase text-aether-amber font-semibold whitespace-nowrap shrink-0">
                 100% Exploded
               </span>
             </div>
@@ -512,7 +512,7 @@ export const ExplodedView: React.FC = () => {
                 setIsPinned(false);
                 setIsAutoPlaying(false);
               }}
-              className="px-3 py-1 bg-black/50 hover:bg-neutral-800 border border-white/10 text-neutral-400 hover:text-white font-mono text-[11px] uppercase tracking-wider rounded transition-colors flex items-center gap-1.5 cursor-pointer"
+              className="w-full sm:w-auto px-3 py-1.5 sm:py-1 bg-black/50 hover:bg-neutral-800 border border-white/10 text-neutral-400 hover:text-white font-mono text-[11px] uppercase tracking-wider rounded transition-colors flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
             >
               <RefreshCw className="w-3 h-3 text-aether-amber" />
               <span>Reset to Neutral</span>

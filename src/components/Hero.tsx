@@ -136,12 +136,12 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
             className="lg:col-span-6 flex flex-col justify-center lg:pr-4"
           >
             
-            {/* Architectural Classification Datum */}
-            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.25em] text-neutral-400 uppercase mb-8">
-              <span className="text-aether-amber font-bold">[ SPEC // AE-01 ]</span>
-              <span className="w-6 h-px bg-neutral-800" />
-              <span>AUTONOMOUS COGNITIVE HUMANOID</span>
-              <span className="text-neutral-600 hidden sm:inline">// REV 2.4</span>
+            {/* Architectural Classification Datum (Strictly Single Line, Zero Awkward Wrapping) */}
+            <div className="flex items-center gap-2.5 sm:gap-3 font-mono text-[10px] sm:text-[11px] tracking-wider text-neutral-400 uppercase mb-6 sm:mb-8 whitespace-nowrap">
+              <span className="text-aether-amber font-bold shrink-0">[ SPEC // AE-01 ]</span>
+              <span className="w-4 sm:w-6 h-px bg-neutral-800 shrink-0" />
+              <span className="shrink-0 text-neutral-300">AUTONOMOUS COGNITIVE HUMANOID</span>
+              <span className="text-neutral-600 hidden xl:inline shrink-0">// REV 2.4</span>
             </div>
 
             {/* Monumental Monolithic Headline (Sized with generous clearance to prevent any viewport overlap) */}
@@ -158,34 +158,34 @@ export const Hero: React.FC<HeroProps> = ({ onExploreEngineering, onReserveClick
 
             {/* Integrated Monolithic Telemetry Datum Array (Replaces 3-box SaaS icon row with unified hardware instrument) */}
             <div className="grid grid-cols-3 divide-x divide-white/10 border border-white/10 rounded-sm bg-neutral-950/90 max-w-lg mb-10 shadow-2xl">
-              <div className="p-4">
-                <div className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest mb-1.5">
+              <div className="p-2.5 sm:p-4">
+                <div className="font-mono text-[9px] sm:text-[10px] text-neutral-400 uppercase tracking-widest mb-1 sm:mb-1.5">
                   COMPUTE
                 </div>
-                <div className="font-mono text-xl sm:text-2xl font-bold text-white">
-                  4.8 <span className="text-xs font-normal text-neutral-400">PFLOPS</span>
+                <div className="font-mono text-base sm:text-2xl font-bold text-white">
+                  4.8 <span className="text-[10px] sm:text-xs font-normal text-neutral-400">PFLOPS</span>
                 </div>
-                <div className="font-mono text-[9px] text-neutral-400 mt-1">Neuromorphic Lattice</div>
+                <div className="font-mono text-[8px] sm:text-[9px] text-neutral-400 mt-0.5 sm:mt-1 truncate">Neuromorphic Lattice</div>
               </div>
 
-              <div className="p-4">
-                <div className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest mb-1.5">
+              <div className="p-2.5 sm:p-4">
+                <div className="font-mono text-[9px] sm:text-[10px] text-neutral-400 uppercase tracking-widest mb-1 sm:mb-1.5">
                   ACTUATION
                 </div>
-                <div className="font-mono text-xl sm:text-2xl font-bold text-white">
-                  52 <span className="text-xs font-normal text-neutral-400">DoF</span>
+                <div className="font-mono text-base sm:text-2xl font-bold text-white">
+                  52 <span className="text-[10px] sm:text-xs font-normal text-neutral-400">DoF</span>
                 </div>
-                <div className="font-mono text-[9px] text-neutral-400 mt-1">Harmonic Micro-Servos</div>
+                <div className="font-mono text-[8px] sm:text-[9px] text-neutral-400 mt-0.5 sm:mt-1 truncate">Harmonic Servos</div>
               </div>
 
-              <div className="p-4">
-                <div className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest mb-1.5">
+              <div className="p-2.5 sm:p-4">
+                <div className="font-mono text-[9px] sm:text-[10px] text-neutral-400 uppercase tracking-widest mb-1 sm:mb-1.5">
                   REFLEX
                 </div>
-                <div className="font-mono text-xl sm:text-2xl font-bold text-white">
-                  1.2 <span className="text-xs font-normal text-neutral-400">ms</span>
+                <div className="font-mono text-base sm:text-2xl font-bold text-white">
+                  1.2 <span className="text-[10px] sm:text-xs font-normal text-neutral-400">ms</span>
                 </div>
-                <div className="font-mono text-[9px] text-neutral-400 mt-1">Sub-Synaptic Loop</div>
+                <div className="font-mono text-[8px] sm:text-[9px] text-neutral-400 mt-0.5 sm:mt-1 truncate">Sub-Synaptic Loop</div>
               </div>
             </div>
 

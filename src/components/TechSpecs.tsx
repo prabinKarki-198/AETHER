@@ -58,14 +58,14 @@ export const TechSpecs: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
           <div>
-            <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-neutral-400 mb-3">
-              <span className="text-aether-amber font-semibold">[ SECTION // 05 ]</span>
-              <span className="text-neutral-600">──</span>
+            <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.25em] text-neutral-400 uppercase mb-4">
+              <span className="text-aether-amber font-bold">05</span>
+              <span className="w-6 h-px bg-neutral-800" />
               <span>PRECISION DATASHEET & TOLERANCE MATRIX</span>
             </div>
-            <h2 className="font-display font-bold text-3xl sm:text-5xl text-white uppercase tracking-tight">
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white uppercase tracking-tight leading-[1.08]">
               TECHNICAL <br />
               <span className="text-aether-amber">
                 SPECIFICATIONS

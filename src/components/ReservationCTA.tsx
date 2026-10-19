@@ -83,13 +83,13 @@ export const ReservationCTA: React.FC<ReservationCTAProps> = () => {
         
         {/* Section Header */}
         <div className="max-w-3xl mb-14">
-          <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-neutral-400 mb-3">
-            <span className="text-aether-amber font-semibold">[ SECTION // 06 ]</span>
-            <span className="text-neutral-600">──</span>
+          <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.25em] text-neutral-400 uppercase mb-4">
+            <span className="text-aether-amber font-bold">06</span>
+            <span className="w-6 h-px bg-neutral-800" />
             <span>HARDWARE COMMISSION & ALLOCATION DOCKET</span>
           </div>
           
-          <h2 className="font-display font-bold text-3xl sm:text-5xl text-white uppercase tracking-tight mb-6">
+          <h2 className="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white uppercase tracking-tight leading-[1.08] mb-6">
             SECURE HARDWARE ALLOCATION. <br />
             <span className="text-aether-amber">PRODUCTION BATCH 01.</span>
           </h2>
@@ -180,7 +180,7 @@ export const ReservationCTA: React.FC<ReservationCTAProps> = () => {
                 </div>
               </div>
 
-              <div className="font-mono text-[10px] text-neutral-500 pt-4 border-t border-neutral-800/80 flex items-center justify-between">
+              <div className="font-mono text-[10px] text-neutral-500 pt-4 border-t border-neutral-800/80 flex flex-wrap items-center justify-between gap-2">
                 <span>EXPORT COMPLIANCE: EAR99 CERTIFIED</span>
                 <span>GLOBAL COURIER FREIGHT VIA INSURED AIR CARGO</span>
               </div>

@@ -128,7 +128,7 @@ export const ProductReveal: React.FC = () => {
                 exit={{ opacity: 0, y: -15 }}
                 transition={{ duration: 0.35, ease: 'easeOut' }}
               >
-                <div className="flex items-center justify-between border-b border-white/10 pb-4 mb-6 font-mono text-xs text-neutral-400">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-4 mb-6 font-mono text-xs text-neutral-400">
                   <span className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                     STATUS: SYNCHRONIZED ARCHITECTURE

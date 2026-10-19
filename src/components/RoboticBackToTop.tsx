@@ -43,10 +43,10 @@ export const RoboticBackToTop: React.FC = () => {
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.7, y: 20 }}
           transition={{ duration: 0.3, ease: 'easeOut' }}
-          className="fixed bottom-10 right-7 sm:bottom-11 z-50 flex flex-col items-center group select-none"
+          className="fixed bottom-6 right-4 sm:bottom-11 sm:right-7 z-50 flex flex-col items-center group select-none"
         >
-          {/* Tooltip on Hover */}
-          <div className="absolute bottom-full right-0 mb-3 opacity-0 group-hover:opacity-100 pointer-events-none transition-all duration-200 flex flex-col items-end">
+          {/* Tooltip on Hover (Desktop Only) */}
+          <div className="hidden sm:flex absolute bottom-full right-0 mb-3 opacity-0 group-hover:opacity-100 pointer-events-none transition-all duration-200 flex-col items-end">
             <div className="px-2.5 py-1 bg-black/90 border border-aether-amber/40 rounded-sm font-mono text-[9px] uppercase tracking-wider text-aether-amber whitespace-nowrap shadow-xl backdrop-blur-md">
               RETURN TO SUMMIT
             </div>

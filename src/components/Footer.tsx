@@ -93,11 +93,11 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Legal / Patent Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-neutral-500">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-neutral-500 text-center sm:text-left">
           <div>
             © 2026 AETHER ROBOTICS CORP. ALL RIGHTS RESERVED. PATENTS PENDING WORLDWIDE.
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-2">
             <span className="hover:text-neutral-400 cursor-pointer">PRIVACY PROTOCOL</span>
             <span className="hover:text-neutral-400 cursor-pointer">TERMS OF ALLOCATION</span>
             <span className="hover:text-neutral-400 cursor-pointer">SECURITY DISCLOSURE</span>
